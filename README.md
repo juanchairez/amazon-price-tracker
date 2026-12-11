@@ -46,7 +46,3 @@ RECIPIENT_EMAIL=destinatario@example.com
 Para Gmail, usa una clave de aplicacion en lugar de la contrasena habitual.
 No compartas ni subas el archivo `.env` ni tus credenciales.
 
-## Interfaz grafica
-
-`CTkinterapp.py` es una prueba independiente de CustomTkinter que abre una
-ventana vacia; no forma parte del verificador de precios.
